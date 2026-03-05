@@ -1,0 +1,87 @@
+/* Full Background */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #000000, #1a1a1a);
+  font-family: 'Georgia', serif;
+}
+
+/* Royal Card */
+.login-box {
+  width: 380px;
+  padding: 45px;
+  background: #111;
+  border-radius: 15px;
+  border: 2px solid gold;
+  box-shadow: 0 0 25px gold;
+  text-align: center;
+}
+
+/* KGF Title */
+.login-title {
+  font-size: 28px;
+  color: gold;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  animation: blink 1.5s infinite alternate;
+}
+
+/* Blink Animation */
+@keyframes blink {
+  from {
+    text-shadow: 0 0 10px gold, 0 0 20px gold;
+  }
+  to {
+    text-shadow: 0 0 20px #ffd700, 0 0 40px #ffd700;
+  }
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid gold;
+  background: black;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.login-input::placeholder {
+  color: #ccc;
+}
+
+.login-input:focus {
+  box-shadow: 0 0 15px gold;
+  border-color: gold;
+}
+
+/* Golden Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: gold;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #ffd700;
+  box-shadow: 0 0 20px gold;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 20px;
+  color: #aaa;
+  font-size: 13px;
+}
